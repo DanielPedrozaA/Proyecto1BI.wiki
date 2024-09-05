@@ -1,0 +1,5 @@
+# Introduccion
+
+El proyecto tiene como objetivo principal el desarrollo de modelos analíticos de textos que permitan identificar y relacionar automáticamente las opiniones de los ciudadanos con los Objetivos de Desarrollo Sostenible (ODS) 3, 4 y 5. Este proyecto se desarrolla en el marco de una colaboración con el Fondo de Poblaciones de las Naciones Unidas (UNFPA), una organización que busca utilizar herramientas analíticas avanzadas para entender mejor las necesidades y percepciones de las comunidades locales.
+
+La Etapa 1 de este proyecto se enfoca en la construcción de modelos de analítica de textos. En esta fase, desempeñamos el rol de científicos de datos, encargándonos de entender y preparar los datos textuales, construir modelos analíticos, y evaluar su desempeño. El objetivo es crear un modelo que pueda analizar automáticamente nuevas opiniones, identificar las problemáticas locales en términos de los ODS seleccionados y proporcionar insights valiosos para las organizaciones involucradas.
