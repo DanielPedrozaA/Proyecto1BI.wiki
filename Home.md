@@ -6,7 +6,7 @@
 * Migues Gomez - 202122562 
 
 # Indice
-1. [Introduccion]() 
+1. [Introduccion](https://github.com/DanielPedrozaA/Proyecto1BI/wiki/Introduccion) 
 2. [Entendimiento del Negocio y Enfoque Analítico]()
 3. [Entendimiento y Preparación de los Datos]()
 4. [Modelado y Evaluación]()
