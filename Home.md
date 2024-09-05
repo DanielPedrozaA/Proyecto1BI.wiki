@@ -1,6 +1,6 @@
 # Proyecto 1 BI 
 
 ## Integrantes
-* Daniel Pedroza -
+* Daniel Pedroza - 202123283
 * Pablo Martinez
 * Migues Gomez
