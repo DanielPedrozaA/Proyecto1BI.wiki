@@ -32,5 +32,7 @@ El impacto de este proyecto en Colombia será significativo, ya que permitirá a
 * Aumentar la efectividad de las intervenciones públicas, esto asegura que los recursos se asignen en áreas que requieren de mayor atención y necesidades, por lo que los resultados tendrán un impacto real en el bienestar de la población.
 
 ## Enfoque Analítico
+El enfoque que se empleará para abordar el problema es de analítica predictiva, específicamente centrado en la clasificación de texto. La tarea principal consiste en clasificar automáticamente las opiniones de los ciudadanos y relacionarlas con los Objetivos de Desarrollo Sostenible (ODS) 3, 4 y 5, que abarcan temas como la salud, la educación y la equidad de género.
 
+### Categoria de Analisis
 
