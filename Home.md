@@ -6,12 +6,11 @@
 * Migues Gomez - 202122562 
 
 # Indice
-1. [Introduccion](https://github.com/DanielPedrozaA/Proyecto1BI/wiki/Introduccion) 
-2. [Entendimiento del Negocio y Enfoque Analítico](https://github.com/DanielPedrozaA/Proyecto1BI/wiki/Entendimiento-del-Negocio-y-Enfoque-Analítico)
-3. [Entendimiento y Preparación de los Datos]()
-4. [Modelado y Evaluación]()
-5. [Resultados]()
-6. [Mapa de Actores]()
-7. [Trabajo en Equipo]()
-8. [Repositorio de Código]()
-9. [Referencias y Recursos Adicionales]()
+1. [Entendimiento del Negocio y Enfoque Analítico](https://github.com/DanielPedrozaA/Proyecto1BI/wiki/Entendimiento-del-Negocio-y-Enfoque-Analítico)
+2. [Entendimiento y Preparación de los Datos]()
+3. [Modelado y Evaluación]()
+4. [Resultados]()
+5. [Mapa de Actores]()
+6. [Trabajo en Equipo]()
+7. [Repositorio de Código]()
+8. [Referencias y Recursos Adicionales]()
