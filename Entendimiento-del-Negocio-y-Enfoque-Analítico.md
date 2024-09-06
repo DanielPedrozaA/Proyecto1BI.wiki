@@ -41,8 +41,8 @@ La tarea de aprendizaje es de clasificación supervisada, esto viene del hecho q
 ### Técnicas y Algoritmos Propuestos
 Las técnicas y algoritmos seleccionados son:
 
-**Support Vector Machine(SVM):*** Este es un algoritmo de clasificación que se utiliza para maximizar el margen entre diferentes clases. En nuestro caso es útil ya que maneja bien las clases separables linealmente como aquellas que no lo son.
+**Support Vector Machine(SVM):** Este es un algoritmo de clasificación que se utiliza para maximizar el margen entre diferentes clases. En nuestro caso es útil ya que maneja bien las clases separables linealmente como aquellas que no lo son.
 
-**Regresion Logistica:*** Este algoritmo se utiliza para modelar la relación entre las características de las opiniones y la probabilidad de pertenecer a una categoría específica de ODS.
+**Regresion Logistica:** Este algoritmo se utiliza para modelar la relación entre las características de las opiniones y la probabilidad de pertenecer a una categoría específica de ODS.
 
-****Random Forest:** Es un modelo de ensamblaje que combina múltiples árboles de decisión para mejorar la precisión y consecuentemente reducir el riesgo de sobreajuste. Este es muy útil para capturar relaciones no lineales en los datos.
+**Random Forest:** Es un modelo de ensamblaje que combina múltiples árboles de decisión para mejorar la precisión y consecuentemente reducir el riesgo de sobreajuste. Este es muy útil para capturar relaciones no lineales en los datos.
