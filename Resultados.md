@@ -25,7 +25,7 @@ La matriz de confusión para el modelo de Regresión Logística nos muestra que 
 ![Matriz de Confusion Random Forest](https://cdn.discordapp.com/attachments/938625558382784532/1281754292260176005/1LiUQgrhddIAAAAASUVORK5CYII.png?ex=66dcde35&is=66db8cb5&hm=a4d8966d27117ca7235bc86014ae77043cfab3479dfdd8bdb65bd4048d88f9fc&)
 
 **Que nos dice la matriz de confusion?:**
-La matriz de confusión para el modelo de Regresión Logística nos muestra 
+La matriz de confusión para el modelo de Regresión Logística nos muestra que para la clase 3 (Buena Salud y Bienestar), de 372 ejemplos, 362 fueron correctamente clasificados, mientras que 5 fueron clasificados incorrectamente como clase 4 y 5 como clase 5. Para la clase 4 (Educación de Calidad), de 402 ejemplos, 391 fueron clasificados correctamente, con 6 errores como clase 3 y 5 como clase 5. Finalmente, para la clase 5 (Igualdad de Género), de 441 ejemplos, 428 fueron correctamente clasificados, mientras que 9 fueron clasificados como clase 4 y 4 como clase 3.
 
 # Analisis de las palabras identificadas y estrategias para la organizacion
 
