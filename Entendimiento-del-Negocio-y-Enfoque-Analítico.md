@@ -40,6 +40,9 @@ Como se mencionó previamente la categoría de análisis es predictiva, esto se 
 La tarea de aprendizaje es de clasificación supervisada, esto viene del hecho que los modelos aprenden a partir de datos etiquetados, siendo las opiniones categorizadas en ODS 3,4, y 5. Esto se utiliza para predecir la categoría de nuevas opiniones no etiquetadas. 
 ### Técnicas y Algoritmos Propuestos
 Las técnicas y algoritmos seleccionados son:
-**Support Vector Machine(SVM):** Este es un algoritmo de clasificación que se utiliza para maximizar el margen entre diferentes clases. En nuestro caso es útil ya que maneja bien las clases separables linealmente como aquellas que no lo son.
-**Regresion Logistica:** Este algoritmo se utiliza para modelar la relación entre las características de las opiniones y la probabilidad de pertenecer a una categoría específica de ODS.
+
+**Support Vector Machine(SVM):*** Este es un algoritmo de clasificación que se utiliza para maximizar el margen entre diferentes clases. En nuestro caso es útil ya que maneja bien las clases separables linealmente como aquellas que no lo son.
+
+**Regresion Logistica:*** Este algoritmo se utiliza para modelar la relación entre las características de las opiniones y la probabilidad de pertenecer a una categoría específica de ODS.
+
 ****Random Forest:*** Es un modelo de ensamblaje que combina múltiples árboles de decisión para mejorar la precisión y consecuentemente reducir el riesgo de sobreajuste. Este es muy útil para capturar relaciones no lineales en los datos.
