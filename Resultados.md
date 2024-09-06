@@ -32,3 +32,40 @@ La matriz de confusión para el modelo de Regresión Logística nos muestra que 
 
 # Analisis de las palabras identificadas y estrategias para la organizacion
 
+A partir de los gráficos que muestran las 20 palabras más utilizadas en los comentarios relacionados con los ODS 3 (Buena Salud y Bienestar), ODS 4 (Educación de Calidad) y ODS 5 (Igualdad de Género), se pueden extraer insights valiosos que orienten a la organización en el diseño de estrategias focalizadas y efectivas para abordar las preocupaciones de los ciudadanos.
+
+
+
+## ODS 3 (Buena Salud y Bienestar)
+En el gráfico del ODS 3, destacan términos como "salud", "atención", "servicios", "pacientes" y "mental", lo que indica que las preocupaciones principales giran en torno a la calidad de los servicios de atención sanitaria, el acceso a la salud mental y la atención a los pacientes. Palabras como "países" y "sistema" también sugieren comparaciones con los servicios de salud en otros lugares y cómo se percibe la calidad del sistema de salud en general.
+
+![Top 20 SBG](https://cdn.discordapp.com/attachments/938625558382784532/1281760634354270230/file-WFIqEMqSpcYKcpNfVsyD3apa.png?ex=66dce41d&is=66db929d&hm=c60346f9183ed2881ae17d681d5384378270ae139de7ce80d8dc79e9a8b19f4d&)
+
+### Estrategias para la Organización:
+
+* Mejorar los servicios de atención sanitaria: El foco en "atención" y "servicios" indica la necesidad de mejorar la eficiencia y calidad en la prestación de servicios médicos, incluyendo la atención a la salud mental, que es otra preocupación frecuente.
+
+* Fortalecer los sistemas de salud pública: La mención del "sistema" y "países" sugiere la necesidad de crear políticas que fortalezcan el sistema de salud local en comparación con estándares internacionales.
+
+## ODS 4 (Educación de Calidad)
+Las palabras más recurrentes en el gráfico del ODS 4 incluyen "educación", "estudiantes", "escuelas" y "docentes", lo que indica que las preocupaciones giran en torno a la infraestructura educativa, el acceso a una educación de calidad y la capacitación de los docentes. Términos como "evaluación" y "OCDE" reflejan un interés en mejorar la evaluación educativa en comparación con estándares globales.
+
+![Top 20 ODS 4](https://cdn.discordapp.com/attachments/938625558382784532/1281761207551918111/file-JSBSDSsuPsvqDDVUpxbCrTLh.png?ex=66dce4a5&is=66db9325&hm=39dfea1ae0ced7d9fced25ae4b3167532e2738bfbec544e1193f5a74f5b2ab56&)
+
+### Estrategias para la Organización:
+
+* Mejorar la infraestructura educativa y el acceso a escuelas para asegurar que más estudiantes puedan beneficiarse de un entorno adecuado para el aprendizaje.
+
+* Fortalecer la capacitación de docentes y mejorar los métodos de evaluación educativa, asegurando que el sistema se alinee con las mejores prácticas internacionales.
+
+## ODS 5 (Igualdad de Género)
+En el gráfico del ODS 5, términos como "mujeres", "género", "igualdad", "hombres", "violencia" y "trabajo" destacan como las principales preocupaciones. Esto refleja que la equidad de género, la lucha contra la violencia de género y la igualdad laboral son temas prioritarios para los ciudadanos.
+
+[https://cdn.discordapp.com/attachments/938625558382784532/1281762203812499469/file-rMkLzAgT06rVEqstHAc2RyTT.png?ex=66dce593&is=66db9413&hm=b85e59d0e94db1bfc82f9b3d4cf452da221d4981e3af1f2deaf74cc7e193a850&](Top 20 ODG 5)
+
+### Estrategias para la Organización:
+
+Promover políticas contra la violencia de género y fortalecer las leyes que protegen a las mujeres, dado que "violencia" es una de las preocupaciones clave.
+
+Fomentar la igualdad laboral entre hombres y mujeres mediante la creación de programas que promuevan la igualdad de oportunidades en el trabajo y en otras esferas sociales.
+
