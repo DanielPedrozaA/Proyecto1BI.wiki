@@ -6,7 +6,8 @@ Los valores de precision y recall en los tres modelos se acercan al 98% en la ma
 
 ![Matriz de Confusion SVM](https://cdn.discordapp.com/attachments/938625558382784532/1281754341912350740/wC2ttJMbjDUBQAAAABJRU5ErkJggg.png?ex=66dcde40&is=66db8cc0&hm=730207ebabe9034b1ce6c04eaeb46a78378d79ff0b867be79eda2f55209be1c4&)
 
-**Que nos dice la matriz de confusion?:**
+**Que nos dice la matriz de confusion?**
+
 La matriz de confusión para el modelo Support Vector Machine (SVM) nos muestra que, de los 372 ejemplos que pertenecen a la clase 3 (Buena Salud y Bienestar), 367 fueron correctamente clasificados, mientras que 3 fueron incorrectamente clasificados como clase 4 y 2 como clase 5. En el caso de la clase 4 (Educación de Calidad), de 402 ejemplos, 394 fueron clasificados correctamente, con 4 clasificaciones erróneas como clase 3 y 4 como clase 5. Finalmente, para la clase 5 (Igualdad de Género), de 441 ejemplos, 433 fueron correctamente clasificados, mientras que 6 fueron clasificados como clase 4 y 2 como clase 3. 
 
 * **Regresion Logistica:** Este alcanzo resultados similares a los que demostro SVM, teniendo una precision general del 98%, esto implica una muy buena opcion a la hora de realizar la tarea de clasificacion multiclase. El algoritmo se basa en el concepto de margenes y vectores de soporte, este modelado genera la relacion de la clase especifica, permitiendo una mayor interpretabilidad sobre las preopucacioines cambiantes de los ciudadanos en relacion con los ODS.
