@@ -14,7 +14,8 @@ La matriz de confusión para el modelo Support Vector Machine (SVM) nos muestra 
 
 ![Matriz de Confusion Regresion Logistica](https://cdn.discordapp.com/attachments/938625558382784532/1281754319611236446/Hib5JAAAAAElFTkSuQmCC.png?ex=66dcde3b&is=66db8cbb&hm=bc41c09d7001e4f60dab85d6e8b4501e35498c667a0b92df9c2578430696eefd&)
 
-**Que nos dice la matriz de confusion?:**
+**Que nos dice la matriz de confusion?**
+
 La matriz de confusión para el modelo de Regresión Logística nos muestra que para la clase 3 (Buena Salud y Bienestar), de 372 ejemplos, 366 fueron correctamente clasificados, mientras que 4 fueron incorrectamente clasificados como clase 4 y 2 como clase 5. En la clase 4 (Educación de Calidad), de 402 ejemplos, 394 fueron clasificados correctamente, con 4 errores al ser clasificados como clase 3 y 4 como clase 5. Finalmente, para la clase 5 (Igualdad de Género), de 441 ejemplos, 432 fueron clasificados correctamente, mientras que 6 fueron clasificados erróneamente como clase 4 y 3 como clase 3. 
 
 
@@ -24,7 +25,8 @@ La matriz de confusión para el modelo de Regresión Logística nos muestra que 
 
 ![Matriz de Confusion Random Forest](https://cdn.discordapp.com/attachments/938625558382784532/1281754292260176005/1LiUQgrhddIAAAAASUVORK5CYII.png?ex=66dcde35&is=66db8cb5&hm=a4d8966d27117ca7235bc86014ae77043cfab3479dfdd8bdb65bd4048d88f9fc&)
 
-**Que nos dice la matriz de confusion?:**
+**Que nos dice la matriz de confusion?**
+
 La matriz de confusión para el modelo de Regresión Logística nos muestra que para la clase 3 (Buena Salud y Bienestar), de 372 ejemplos, 362 fueron correctamente clasificados, mientras que 5 fueron clasificados incorrectamente como clase 4 y 5 como clase 5. Para la clase 4 (Educación de Calidad), de 402 ejemplos, 391 fueron clasificados correctamente, con 6 errores como clase 3 y 5 como clase 5. Finalmente, para la clase 5 (Igualdad de Género), de 441 ejemplos, 428 fueron correctamente clasificados, mientras que 9 fueron clasificados como clase 4 y 4 como clase 3.
 
 # Analisis de las palabras identificadas y estrategias para la organizacion
