@@ -61,7 +61,7 @@ Las palabras más recurrentes en el gráfico del ODS 4 incluyen "educación", "e
 ## ODS 5 (Igualdad de Género)
 En el gráfico del ODS 5, términos como "mujeres", "género", "igualdad", "hombres", "violencia" y "trabajo" destacan como las principales preocupaciones. Esto refleja que la equidad de género, la lucha contra la violencia de género y la igualdad laboral son temas prioritarios para los ciudadanos.
 
-[https://cdn.discordapp.com/attachments/938625558382784532/1281762203812499469/file-rMkLzAgT06rVEqstHAc2RyTT.png?ex=66dce593&is=66db9413&hm=b85e59d0e94db1bfc82f9b3d4cf452da221d4981e3af1f2deaf74cc7e193a850&](Top 20 ODG 5)
+![Top 20 ODS 5](https://cdn.discordapp.com/attachments/938625558382784532/1281762203812499469/file-rMkLzAgT06rVEqstHAc2RyTT.png?ex=66dce593&is=66db9413&hm=b85e59d0e94db1bfc82f9b3d4cf452da221d4981e3af1f2deaf74cc7e193a850&)
 
 ### Estrategias para la Organización:
 
