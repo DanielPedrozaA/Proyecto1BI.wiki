@@ -45,4 +45,4 @@ Las técnicas y algoritmos seleccionados son:
 
 **Regresion Logistica:*** Este algoritmo se utiliza para modelar la relación entre las características de las opiniones y la probabilidad de pertenecer a una categoría específica de ODS.
 
-****Random Forest:*** Es un modelo de ensamblaje que combina múltiples árboles de decisión para mejorar la precisión y consecuentemente reducir el riesgo de sobreajuste. Este es muy útil para capturar relaciones no lineales en los datos.
+****Random Forest:** Es un modelo de ensamblaje que combina múltiples árboles de decisión para mejorar la precisión y consecuentemente reducir el riesgo de sobreajuste. Este es muy útil para capturar relaciones no lineales en los datos.
