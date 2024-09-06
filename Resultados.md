@@ -65,7 +65,7 @@ En el gráfico del ODS 5, términos como "mujeres", "género", "igualdad", "homb
 
 ### Estrategias para la Organización:
 
-Promover políticas contra la violencia de género y fortalecer las leyes que protegen a las mujeres, dado que "violencia" es una de las preocupaciones clave.
+* Promover políticas contra la violencia de género y fortalecer las leyes que protegen a las mujeres, dado que "violencia" es una de las preocupaciones clave.
 
-Fomentar la igualdad laboral entre hombres y mujeres mediante la creación de programas que promuevan la igualdad de oportunidades en el trabajo y en otras esferas sociales.
+* Fomentar la igualdad laboral entre hombres y mujeres mediante la creación de programas que promuevan la igualdad de oportunidades en el trabajo y en otras esferas sociales.
 
