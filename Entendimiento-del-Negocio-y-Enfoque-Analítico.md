@@ -35,4 +35,10 @@ El impacto de este proyecto en Colombia será significativo, ya que permitirá a
 El enfoque que se empleará para abordar el problema es de analítica predictiva, específicamente centrado en la clasificación de texto. La tarea principal consiste en clasificar automáticamente las opiniones de los ciudadanos y relacionarlas con los Objetivos de Desarrollo Sostenible (ODS) 3, 4 y 5, que abarcan temas como la salud, la educación y la equidad de género.
 
 ### Categoria de Analisis
-
+Como se menciono previamente la categoria de analisis es predictiva, esto se basa en el hecho de que el objetivo principal es predecir la categoria (ODS) a la que pertenece una opinion o reseña de un contenido textual. Al ser predictivo se identicaran patrones y caracteristicas clave en las opiniones publicas para mejorar la toma de decisiones y politicas publicas. 
+### Tarea de Aprendizaje 
+La tarea de aprendizaje es de clasificacion supervisada, esto viene del hecho que los modelos aprenden a partir de datos etiquetados, siendo las opiniones categorizadas en ODS 3,4, y 5. Esto se utiliza para predecir la categoria de nuevas opiniones no etiquetadas. 
+### Tecnicas y Algoritmos Propuestos
+Las tecnicas y algoritmos seleccionados son:
+**Support Vector Machine(SVM):** Este es un algoritmo de clasificacion que se utiliza para maximiza el margen entre diferentes clases. En nuestro caso es util ya que maneja bien las clases separables linealmente como aquellas que no lo son.
+**Regresion Logistica:** Este algoritmo 
