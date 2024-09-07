@@ -6,4 +6,4 @@
 * Migues Gomez - 202122562 
 
 # Indice
-1.  [Etapa 1](https://github.com/DanielPedrozaA/Proyecto1BI/wiki/Etapa-1)
+1.  [Etapa 1: Construcción de modelos de analítica de textos](https://github.com/DanielPedrozaA/Proyecto1BI/wiki/Etapa-1)
