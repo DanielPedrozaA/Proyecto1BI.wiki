@@ -1,4 +1,4 @@
-# Proyecto 1 BI 
+# Proyecto 1 Inteligencia de Negocios 
 
 ## Integrantes
 * Daniel Pedroza - 202123283
