@@ -6,4 +6,5 @@
 5. [Mapa de Actores]()
 6. [Trabajo en Equipo]()
 7. [Repositorio de Código]()
-8. [Referencias y Recursos Adicionales]()
+8. [Imagenes]()
+9. [Referencias y Recursos Adicionales]()
