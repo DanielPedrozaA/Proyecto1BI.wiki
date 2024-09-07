@@ -10,4 +10,5 @@ Los análisis mostraron que las principales preocupaciones de los ciudadanos est
 * ODS 3 (Buena Salud y Bienestar): Calidad de los servicios de atención sanitaria y salud mental.
 * ODS 4 (Educación de Calidad): Infraestructura educativa y capacitación docente.
 * ODS 5 (Igualdad de Género): Equidad laboral y lucha contra la violencia de género.
+
 Estos resultados ofrecen valiosos insights que pueden guiar a las organizaciones en el diseño de estrategias más efectivas para abordar las preocupaciones ciudadanas en estas áreas.
