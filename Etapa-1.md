@@ -6,5 +6,5 @@
 5. [Mapa de Actores]()
 6. [Trabajo en Equipo]()
 7. [Repositorio de Código]()
-8. [Imagenes]()
+8. [Imagenes](https://github.com/DanielPedrozaA/Proyecto1BI/wiki/Imagenes)
 9. [Referencias y Recursos Adicionales]()
