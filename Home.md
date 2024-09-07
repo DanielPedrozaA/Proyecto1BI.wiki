@@ -6,4 +6,4 @@
 * Migues Gomez - 202122562 
 
 # Indice
-1. [Etapa 1](https://github.com/DanielPedrozaA/Proyecto1BI/wiki/Entendimiento-del-Negocio-y-Enfoque-Analítico)
+1.  [Etapa 1](https://github.com/DanielPedrozaA/Proyecto1BI/wiki/Etapa-1)
